@@ -5,6 +5,8 @@ This repository contains low-level bindings for [xatlas](https://github.com/jpcy
 [![CD](https://github.com/EvergineTeam/XAtlas.NET/actions/workflows/CD.yml/badge.svg)](https://github.com/EvergineTeam/XAtlas.NET/actions/workflows/CD.yml)
 [![Nuget](https://img.shields.io/nuget/v/Evergine.Bindings.XAtlas?logo=nuget)](https://www.nuget.org/packages/Evergine.Bindings.XAtlas)
 
+> Targets .NET 11 (`net11.0`). On .NET 10, stay on `Evergine.Bindings.XAtlas` 2026.4.2.9, the last version built for it.
+
 This repository provides a **lightweight, automatically generated C# binding** for the native [xatlas](https://github.com/jpcy/xatlas) library. xatlas is an open-source library for generating high-quality UV atlases for 3D geometry. This binding allows .NET developers to access xatlas functionality in managed C# code.
 
 ## Features
